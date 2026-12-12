@@ -68,7 +68,7 @@ func InList[T comparable](list []T, elm T) bool {
 func UseVar(any any) {}
 
 // function that iterates through the list of string, for each element it
-// replaces the occurence of old with new, and returns the updated list
+// replaces the occurrence of old with new, and returns the updated list
 func ReplaceInList(src []string, old string, new string) []string {
 	lenSrc := len(src)
 	result := make([]string, lenSrc)
